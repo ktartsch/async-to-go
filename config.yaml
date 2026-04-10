@@ -1,0 +1,10 @@
+package: models
+output_path: gen/events.gen.go
+
+type_replacements:
+  CorrelationId:
+    type: model.CorrelationId
+    import: path/to/model
+  CreatedAt:
+    type: time.Time
+    import: time
