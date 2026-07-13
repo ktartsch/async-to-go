@@ -1,4 +1,4 @@
-module async-to-go
+module github.com/ktartsch/async-to-go
 
 go 1.26
 
